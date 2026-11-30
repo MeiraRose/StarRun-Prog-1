@@ -1,6 +1,0 @@
-class Astroid {
-  
-  Astroid () {
-    
-  }
-}
